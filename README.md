@@ -1,6 +1,6 @@
-# HexTechAI 🤖⚡
+# QuickAI 🤖⚡
 
-**HexTechAI** is a premium, full-stack AI-powered SaaS suite that aggregates content generation, image generation & manipulation, and document intelligence tools into a single, cohesive user experience. Built using React 19 (Vite), Express, PostgreSQL (Neon DB), and Clerk authentication, the platform coordinates multiple top-tier AI services including Gemini models, ClipDrop, and Cloudinary's AI engine.
+**QuickAI** is a premium, full-stack AI-powered SaaS suite that aggregates content generation, image generation & manipulation, and document intelligence tools into a single, cohesive user experience. Built using React 19 (Vite), Express, PostgreSQL (Neon DB), and Clerk authentication, the platform coordinates multiple top-tier AI services including Gemini models, ClipDrop, and Cloudinary's AI engine.
 
 ---
 
